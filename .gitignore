@@ -1,0 +1,16 @@
+# Godot 4 editor and import cache
+.godot/
+build/
+*.translation
+
+# Freebuff Desktop local data
+.freebuff/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Backups and temporary files
+*.bak
+*.blend1
+*.tmp
