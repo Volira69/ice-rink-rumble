@@ -1,0 +1,45 @@
+{
+  "name": "Ice Rink Rumble",
+  "version": 1,
+  "colors": {
+    "snow_white": "#F7FCFF",
+    "ice_blue": "#7FD8FF",
+    "deep_blue": "#0C1B36",
+    "penguin_black": "#1A1A2E",
+    "beak_orange": "#FF8A3C",
+    "gold": "#FFD166",
+    "rarity_common": "#DBE9F7",
+    "rarity_uncommon": "#7DFF9B",
+    "rarity_rare": "#7FD8FF",
+    "rarity_epic": "#C79BFF",
+    "rarity_legendary": "#FFD166",
+    "accent_cyan": "#9FE8FF",
+    "accent_red": "#FF596E",
+    "accent_green": "#7DFF9B",
+    "accent_muted": "#6F86A3"
+  },
+  "materials": {
+    "roughness_min": 0.6,
+    "roughness_max": 0.9,
+    "max_materials_per_model": 4
+  },
+  "models": {
+    "unit": "metre",
+    "scale": 1.0,
+    "origin": "bottom_center",
+    "forward": "-Z",
+    "triangles": {
+      "normal_min": 300,
+      "normal_max": 2000,
+      "boss_max": 5000
+    },
+    "character_height_range_m": [0.8, 1.6]
+  },
+  "icons": {
+    "size": 64,
+    "line_width": 4,
+    "cap": "round",
+    "max_glyph_colors": 2,
+    "accent_colors": 1
+  }
+}

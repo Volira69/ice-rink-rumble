@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="35%" r="80%">
+      <stop offset="0%" stop-color="#4aa7e6"/>
+      <stop offset="100%" stop-color="#0a1b33"/>
+    </radialGradient>
+  </defs>
+  <rect width="256" height="256" rx="52" fill="url(#bg)"/>
+  <ellipse cx="128" cy="220" rx="92" ry="18" fill="#d6f1ff" opacity="0.25"/>
+  <!-- body -->
+  <ellipse cx="128" cy="165" rx="64" ry="62" fill="#18243b"/>
+  <ellipse cx="128" cy="174" rx="40" ry="44" fill="#f5f8ff"/>
+  <!-- head -->
+  <circle cx="128" cy="100" r="62" fill="#18243b"/>
+  <ellipse cx="100" cy="104" rx="28" ry="33" fill="#f5f8ff"/>
+  <ellipse cx="156" cy="104" rx="28" ry="33" fill="#f5f8ff"/>
+  <!-- eyes -->
+  <circle cx="103" cy="106" r="10" fill="#080b12"/>
+  <circle cx="153" cy="106" r="10" fill="#080b12"/>
+  <circle cx="100" cy="102" r="3.5" fill="#ffffff"/>
+  <circle cx="150" cy="102" r="3.5" fill="#ffffff"/>
+  <!-- beak -->
+  <path d="M128 112 L154 128 L128 152 L102 128 Z" fill="#ff9a2b"/>
+  <path d="M128 136 L150 128 L128 152 Z" fill="#e57b1c"/>
+  <!-- tuft -->
+  <path d="M128 42 L140 16 L130 48 Z" fill="#18243b"/>
+  <path d="M112 46 L96 24 L120 50 Z" fill="#18243b"/>
+  <path d="M144 46 L160 24 L136 50 Z" fill="#18243b"/>
+  <!-- fish launcher hint -->
+  <g transform="rotate(-18 196 188)">
+    <rect x="150" y="178" width="78" height="20" rx="8" fill="#63cdf2"/>
+    <rect x="218" y="174" width="14" height="28" rx="5" fill="#ffb43a"/>
+    <rect x="132" y="174" width="34" height="28" rx="7" fill="#9c5b33"/>
+    <path d="M190 160 Q206 150 222 160 Q206 170 190 160 Z" fill="#c2f1ff"/>
+  </g>
+</svg>
